@@ -1,0 +1,40 @@
+{
+  "email": "abhayemani8@gmail.com",
+  "location": "Kukatpally, Hyderabad, India",
+  "github": "https://github.com/MONARCH1108",
+  "linkedin": "https://www.linkedin.com/in/e-y-s-v-s-abhay/",
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/MONARCH1108",
+      "icon": "fa-brands fa-github"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/e-y-s-v-s-abhay/",
+      "icon": "fa-brands fa-linkedin-in"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:abhayemani8@gmail.com",
+      "icon": "fa-regular fa-envelope"
+    }
+  ],
+  "heroSocials": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/e-y-s-v-s-abhay/",
+      "icon": "fa-brands fa-linkedin-in"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/MONARCH1108",
+      "icon": "fa-brands fa-github"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://x.com/monarch_royale",
+      "icon": "fa-brands fa-x-twitter"
+    }
+  ]
+}

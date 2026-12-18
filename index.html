@@ -1,251 +1,95 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MONARCH | Portfolio</title>
-<link href="styles.css" rel="stylesheet"/>
-<!-- Font Awesome -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Cormorant+Garamond:wght@400;600&amp;display=swap" rel="stylesheet"/>
-<link href="images/favicon.ico" rel="icon" type="image/x-icon"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="MONARCH — portfolio of E.Y.S.V.S Abhay, AI and Full-Stack Engineer.">
+  <title>MONARCH — E.Y.S.V.S Abhay</title>
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
-<!-- Header -->
-<header>
-<div class="container">
-<nav>
-<div class="logo">
-<img alt="Monarch Logo" src="images/2.png"/>
-<h1>E.Y.S.V.S Abhay</h1>
-</div>
-<div class="menu-toggle">
-<i class="fas fa-bars"></i>
-</div>
-<ul class="nav-links">
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#achievements">Achievements</a></li>
-<li><a href="#certifications">Certifications</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
-</div>
-</header>
-<!-- Hero Section -->
-<section class="hero" id="home">
-<div class="container">
-<div class="hero-content">
-<img alt="Monarch Crown Logo" class="hero-logo" src="images/2.png"/>
-<h1>E.Y.S.V.S Abhay</h1>
-<p>Building intelligent software — from autonomous AI systems to production-ready full-stack applications.</p>
-<a class="btn hero-btn" href="#about">Know More</a>
-</div>
-</div>
-<a class="scroll-down" href="#about">
-<i class="fas fa-chevron-down"></i>
-</a>
-</section>
-<!-- About Section -->
-<section class="about" id="about">
-<div class="container">
-<h2 class="section-title">About Me</h2>
-<div class="about-content">
-<div class="about-image">
-<img alt="Your Profile Picture" src="images/pic.jpeg" style="width: 60%;"/>
-</div>
-<div class="about-text">
-<h2>Who Am I?</h2>
-<p>I'm an AI &amp; Full-Stack Engineer who builds intelligent software end to end — from RAG pipelines, LLM applications, and semantic search systems to production-ready web applications with React, Node.js, and PostgreSQL. My core interest lies in applying AI and deep learning to solve real-world problems and building smart automation solutions around them.</p>
-<p>Beyond the core stack, I'm always exploring emerging areas like AI agents and autonomous systems, and how they intersect with startups and product building.</p>
-<div class="skills" data-content="skills">
-<h3>Technical Skills</h3>
+  <header class="site-header">
+    <a class="brand" href="#work" data-view-link="work" aria-label="Monarch home">
+      <img src="images/2.png" alt="">
+      <span>MONARCH</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <button class="nav-item is-active" data-view="work" aria-current="page">Work</button>
+      <button class="nav-item" data-view="stack">Stack</button>
+      <button class="nav-item" data-view="about">About</button>
+      <button class="nav-item" data-view="experience">Experience</button>
+      <button class="nav-item" data-view="certificates">Certificates</button>
+      <button class="nav-item" data-view="events">Events</button>
+      <button class="nav-item" data-view="contact">Contact</button>
+    </nav>
+    <button class="talk-link" data-view="contact">Let’s Talk <span aria-hidden="true">↗</span></button>
+  </header>
 
+  <main id="main-content" class="app-main">
+    <section class="view-panel work-view is-visible" data-panel="work" aria-labelledby="hero-title">
+      <div class="hero-band">
+        <div class="hero-copy">
+          <h1 id="hero-title" data-profile="name" tabindex="-1">E.Y.S.V.S Abhay</h1>
+          <p class="hero-role" data-profile="title">AI &amp; Full-Stack Dev</p>
+          <p class="hero-summary" data-profile="summary">AI engineer building practical, full-stack products.</p>
+          <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
+        </div>
+        <div class="identity-art">
+          <img class="hero-brand-logo" src="images/monarch-logo-transparent.png" alt="Monarch crown logo">
+        </div>
+      </div>
+      <section class="project-explorer" id="project-explorer" aria-label="Projects">
+        <div class="project-list-column">
+          <div class="section-kicker"><h2>Projects</h2></div>
+          <div class="project-list" id="project-list" role="listbox" aria-label="Choose a project"></div>
+        </div>
+        <article class="project-detail" id="project-detail" aria-live="polite"></article>
+      </section>
+    </section>
 
+    <section class="view-panel content-view" data-panel="stack" hidden>
+      <div class="view-heading"><p class="eyebrow">TOOLS &amp; PRACTICE</p><h1 tabindex="-1">Engineering <span>stack</span></h1><p>Technologies I use to design, build and ship software.</p></div>
+      <div class="stack-grid" id="stack-grid"></div>
+    </section>
 
+    <section class="view-panel content-view about-view" data-panel="about" hidden>
+      <div class="view-heading"><p class="eyebrow">THE PERSON BEHIND THE WORK</p><h1 tabindex="-1">About <span>Me</span></h1></div>
+      <div class="about-layout"><div class="about-photo-wrap"><img id="profile-photo" src="images/pic.jpeg" alt="E.Y.S.V.S Abhay"></div><div class="about-copy"><p class="about-role" data-profile="title">AI &amp; FULL-STACK ENGINEER</p><h2 data-profile="name">E.Y.S.V.S Abhay</h2><p class="about-summary" data-profile="about"></p><h3>Engineering interests</h3><div class="interest-list" id="interest-list"></div><div class="about-links" id="about-links"></div></div></div>
+    </section>
 
+    <section class="view-panel content-view" data-panel="experience" hidden>
+      <div class="view-heading"><p class="eyebrow">BUILDING IN PRACTICE</p><h1 tabindex="-1">Experience</h1></div>
+      <div class="timeline-list" id="experience-list"></div>
+    </section>
 
+    <section class="view-panel content-view" data-panel="certificates" hidden>
+      <div class="view-heading"><p class="eyebrow">LEARNING &amp; CREDENTIALS</p><h1 tabindex="-1">Certificates</h1></div>
+      <div class="credential-list" id="certificate-list"></div>
+    </section>
 
+    <section class="view-panel content-view" data-panel="events" hidden>
+      <div class="view-heading"><p class="eyebrow">COLLABORATION &amp; COMMUNITY</p><h1 tabindex="-1">Events</h1></div>
+      <div class="timeline-list" id="event-list"></div>
+    </section>
 
-</div>
-<a class="btn" href="#contact">Contact Me</a>
-</div>
-</div>
-</div>
-</section>
-<!-- Experience Section -->
-<section class="experience" id="experience">
-<div class="container">
-<h2 class="section-title">Experience</h2>
-<div class="experience-container">
-<div class="experience-card">
-<div class="experience-header">
-<h3 class="experience-title">Software Engineer</h3>
-<span class="experience-date">May 2026 - Present</span>
-</div>
-<p class="experience-company"><b><u>SpinSci Technologies LLC</u></b></p>
-<p class="experience-description"><li>Developing and engineering production-ready software solutions across AI, backend systems, APIs, and full-stack applications.</li></p>
-</div>
-<div class="experience-card">
-<div class="experience-header">
-<h3 class="experience-title">AI Product Developer Intern</h3>
-<span class="experience-date">Feb 2025 - Present</span>
-</div>
-<p class="experience-company"><b><u>SpinSci Technologies LLC</u></b></p>
-<p class="experience-description"><li>Working on Gen AI and LLM solutionss involved in developing intelligent systems and applying these models to real-world scenarios.</li></p>
-</div>
-<div class="experience-card">
-<div class="experience-header">
-<h3 class="experience-title">Intern</h3>
-<span class="experience-date">Jan 2025 - March 2025</span>
-</div>
-<p class="experience-company"><b><u>Innomatics Research Labs</u></b></p>
-<p class="experience-description"><li>Focused on Data Science and Data Analysis. Engaged in real-time projects applying statistical methods and machine learning models to extract insights and build data-driven solutions.</li></p>
-</div>
-<div class="experience-card">
-<div class="experience-header">
-<h3 class="experience-title">Member of Technical Department</h3>
-<span class="experience-date">Jun 2024 - Feb 2025</span>
-</div>
-<p class="experience-company"><b><u>CIE (Center for Innovation and Entrepreneurship), MLRIT</u></b></p>
-<p class="experience-description"><li>Mentored first-year students during their micro-project sessions. One of the teams guided won 1st place in the Innovation Challenge for their semi-automatic vacuum cleaner project.</li></p>
-</div>
-<div class="experience-card">
-<div class="experience-header">
-<h3 class="experience-title">Research and Development Group Lead</h3>
-<span class="experience-date">Jan 2024 - Feb 2025</span>
-</div>
-<p class="experience-company"><b><u>Service To Mankind</u></b></p>
-<p class="experience-description">
-<li>Leveraged social media platforms to raise awareness about issues in orphanages, old age homes, and similar institutions.</li> <br/>
-<li>Utilized social media strategies to enhance trust in NGOs and secure more funding for future initiatives.</li>
-</p>
-</div>
-<div class="experience-card">
-<div class="experience-header">
-<h3 class="experience-title">Volunteer</h3>
-<span class="experience-date">Jan 2023 - Jan 2024</span>
-</div>
-<p class="experience-company"><b><u>Service To Mankind</u></b></p>
-<p class="experience-description">
-<li>Participated in various events to support the poor and needy by providing food packets, clothing, and other essential livelihood items.</li> <br/>
-<li>Organized events at government schools, distributing educational essentials like books and supplies to create a long-term impact.</li>
-</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Projects Section -->
-<section class="projects" id="projects">
-<div class="container">
-<h2 class="section-title">Projects</h2>
-<div class="projects-filter">
-<button class="filter-btn active" data-filter="all">All</button>
-<button class="filter-btn" data-filter="web">Web Development</button>
-<button class="filter-btn" data-filter="ml">Machine Learning</button>
-<button class="filter-btn" data-filter="genai">GenAI</button>
-</div>
-<div class="projects-grid" data-content="projects-grid"></div>
-</div>
-</section>
-<!-- Hackathons & Achievements Section -->
-<section class="achievements" id="achievements">
-<div class="container">
-<h2 class="section-title">Hackathons &amp; Events</h2>
-<div class="achievements-container" data-content="achievements-container"></div>
-</div>
-</section>
-<!-- Certifications Section -->
-<section class="certifications" id="certifications">
-<div class="container">
-<h2 class="section-title">Certifications</h2>
-<div class="certifications-container" data-content="certifications-container"></div>
-</div>
-</section>
-<!-- Contact Section -->
-<section class="contact" id="contact">
-<div class="container">
-<h2 class="section-title">To Contact</h2>
-<div class="contact-container">
-<div class="contact-info">
-<div class="contact-item">
-<div class="contact-icon">
-<i class="fas fa-map-marker-alt"></i>
-</div>
-<div class="contact-text">
-<h3>Location</h3>
-<p>Kukatpally, Hyderabad, India</p>
-</div>
-</div>
-<div class="contact-item">
-<div class="contact-icon">
-<i class="fas fa-envelope"></i>
-</div>
-<div class="contact-text">
-<h3>abhayemani8@gmail.com</h3>
-<a href="mailto:abhayemani8@gmail.com">abhayemani8@gmail.com</a>
-</div>
-</div>
-<div class="contact-item">
-<div class="contact-icon">
-<i class="fab fa-linkedin"></i>
-</div>
-<div class="contact-text">
-<h3>LinkedIn</h3>
-<a href="https://www.linkedin.com/in/e-y-s-v-s-abhay/" target="_blank">https://www.linkedin.com/in/e-y-s-v-s-abhay/</a>
-</div>
-</div>
-<div class="contact-item">
-<div class="contact-icon">
-<i class="fab fa-github"></i>
-</div>
-<div class="contact-text">
-<h3>GitHub</h3>
-<a href="https://github.com/MONARCH1108" target="_blank">https://github.com/MONARCH1108</a>
-</div>
-</div>
-</div>
-<!-- Single form with proper Netlify attributes -->
-<form action="/success" class="contact-form" data-netlify="true" method="POST" name="contact" netlify-honeypot="bot-field">
-<!-- Hidden fields for Netlify -->
-<input name="form-name" type="hidden" value="contact"/>
-<div class="form-group">
-<input class="form-control" name="name" placeholder="Your Name" required="" type="text"/>
-</div>
-<div class="form-group">
-<input class="form-control" name="email" placeholder="Your Email" required="" type="email"/>
-</div>
-<div class="form-group">
-<input class="form-control" name="subject" placeholder="Subject" type="text"/>
-</div>
-<div class="form-group">
-<textarea class="form-control" name="message" placeholder="Your Message" required=""></textarea>
-</div>
-<button class="submit-btn" type="submit">Send Message</button>
-</form>
-</div>
-</div>
-</section>
-<!-- Footer -->
-<footer>
-<div class="container">
-<img alt="Monarch Logo" class="footer-logo" src="images/2.png"/>
-<div class="social-links">
-<a class="social-link" href="https://www.youtube.com/@Monarch_Royale"><i class="fab fa-youtube"></i></a>
-<a class="social-link" href="https://x.com/monarch_royale"><i class="fab fa-twitter"></i></a>
-<a class="social-link" href="https://www.instagram.com/monarch_codes/"><i class="fab fa-instagram"></i></a>
-<a class="social-link" href="https://www.linkedin.com/in/e-y-s-v-s-abhay/"><i class="fab fa-linkedin-in"></i></a>
-<a class="social-link" href="https://github.com/MONARCH1108"><i class="fab fa-github"></i></a>
-<a class="social-link" href="https://medium.com/@abhayemani8"><i class="fab fa-medium-m"></i></a>
-</div>
-<p class="copyright">© 2025 @ developed by E.Y.S.V.S ABHAY/ MONARCH_ROYALE</p>
-</div>
-</footer>
-<!-- JavaScript -->
-<script defer="True" src="js/app.js"></script>
+    <section class="view-panel content-view contact-view" data-panel="contact" hidden>
+      <div class="view-heading"><p class="eyebrow">START A CONVERSATION</p><h1 tabindex="-1">Let’s build <span>something</span>.</h1><p>Reach out about engineering, AI systems or product work.</p></div>
+      <div class="contact-grid" id="contact-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-signature"><img src="images/2.png" alt=""><span>BUILD <i>•</i> INNOVATE <i>•</i> <b>DEPLOY</b></span></div>
+    <div class="footer-links" id="footer-links"></div>
+    <span class="copyright">© <span id="year"></span> E.Y.S.V.S Abhay</span>
+  </footer>
 </body>
 </html>

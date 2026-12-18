@@ -1,0 +1,52 @@
+[
+  {
+    "role": "Software Engineer",
+    "company": "SpinSci Technologies LLC",
+    "date": "May 2026 - Present",
+    "responsibilities": [
+      "Developing and engineering production-ready software solutions across AI, backend systems, APIs, and full-stack applications."
+    ]
+  },
+  {
+    "role": "AI Product Developer Intern",
+    "company": "SpinSci Technologies LLC",
+    "date": "Feb 2025 - Present",
+    "responsibilities": [
+      "Working on Gen AI and LLM solutions involved in developing intelligent systems and applying these models to real-world scenarios."
+    ]
+  },
+  {
+    "role": "Intern",
+    "company": "Innomatics Research Labs",
+    "date": "Jan 2025 - March 2025",
+    "responsibilities": [
+      "Focused on Data Science and Data Analysis. Engaged in real-time projects applying statistical methods and machine learning models to extract insights and build data-driven solutions."
+    ]
+  },
+  {
+    "role": "Member of Technical Department",
+    "company": "CIE (Center for Innovation and Entrepreneurship), MLRIT",
+    "date": "Jun 2024 - Feb 2025",
+    "responsibilities": [
+      "Mentored first-year students during their micro-project sessions. One of the teams guided won 1st place in the Innovation Challenge for their semi-automatic vacuum cleaner project."
+    ]
+  },
+  {
+    "role": "Research and Development Group Lead",
+    "company": "Service To Mankind",
+    "date": "Jan 2024 - Feb 2025",
+    "responsibilities": [
+      "Leveraged social media platforms to raise awareness about issues in orphanages, old age homes, and similar institutions.",
+      "Utilized social media strategies to enhance trust in NGOs and secure more funding for future initiatives."
+    ]
+  },
+  {
+    "role": "Volunteer",
+    "company": "Service To Mankind",
+    "date": "Jan 2023 - Jan 2024",
+    "responsibilities": [
+      "Participated in various events to support the poor and needy by providing food packets, clothing, and other essential livelihood items.",
+      "Organized events at government schools, distributing educational essentials like books and supplies to create a long-term impact."
+    ]
+  }
+]

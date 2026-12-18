@@ -1,0 +1,25 @@
+{
+  "brand": "MONARCH",
+  "name": "E.Y.S.V.S Abhay",
+  "title": "AI & Full-Stack Dev",
+  "headline": "I build intelligent systems. And the products around them.",
+  "summary": "I build practical AI systems and full-stack products.",
+  "about": "I build intelligent software end to end ? from RAG pipelines, LLM applications, and semantic search systems to production-ready web applications. My core interest is applying AI and deep learning to real-world problems and building useful automation around them.",
+  "interests": [
+    "AI systems",
+    "Agentic workflows",
+    "Full-stack product engineering"
+  ],
+  "photo": "images/pic.jpeg",
+  "github": "https://github.com/MONARCH1108",
+  "linkedin": "https://www.linkedin.com/in/e-y-s-v-s-abhay/",
+  "resume": "",
+  "cubeName": "E.Y.S.V.S",
+  "cubeWord": "ABHAY",
+  "headlineBefore": "I build intelligent systems.",
+  "headlineMiddle": "And the",
+  "headlineAccent": "products",
+  "headlineAfter": "around them.",
+  "buildingTitle": "MONARCH AI BOT",
+  "buildingSubtitle": "Persistent conversational memory"
+}

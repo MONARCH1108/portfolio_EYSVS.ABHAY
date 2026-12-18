@@ -1,8 +1,8 @@
 [
   {
     "title": "Monarch AI Bot",
-    "image": "images/monarch-ai-bot.png",
-    "imageAlt": "Monarch AI Bot",
+    "image": "",
+    "imageAlt": "Monarch AI Bot project illustration",
     "technologies": [
       "React",
       "FastAPI",
@@ -19,26 +19,37 @@
     ],
     "links": [
       {
-        "label": "GitHub",
+        "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/monarch-AI-Bot",
-        "icon": ["fab", "fa-github"]
+        "type": "github"
       },
       {
         "label": "Live Demo",
         "url": "https://monarchaibot.netlify.app/",
-        "icon": ["fas", "fa-globe"]
+        "type": "external"
       },
       {
         "label": "Documentation",
         "url": "https://abhay-codejournal.netlify.app/Monarch-AI-Bot/RELEASE_NOTES_v1.2.0",
-        "icon": ["fas", "fa-book"]
+        "type": "external"
       }
-    ]
+    ],
+    "id": "monarch-ai-bot",
+    "description": "A personal AI assistant built around persistent conversational memory.",
+    "overview": "Personal assistant with persistent memory.",
+    "features": [
+      "Persistent conversational memory",
+      "Multi-conversation support"
+    ],
+    "architecture": "React and FastAPI client/server application; PostgreSQL and pgvector support memory retrieval.",
+    "engineering": "React, FastAPI, Groq, PostgreSQL, MemPalace and pgvector from the existing project record.",
+    "shortDescription": "Personal AI assistant with persistent memory.",
+    "artLabel": "MONARCH AI BOT"
   },
   {
     "title": "AI-RAG-Assist",
     "image": "images/project_1.png",
-    "imageAlt": "AI-RAG-Assist",
+    "imageAlt": "AI-RAG-Assist project screenshot",
     "technologies": [
       "Python",
       "Flask",
@@ -55,16 +66,28 @@
     ],
     "links": [
       {
-        "label": "GitHub",
+        "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/AI_Rag_Assist",
-        "icon": ["fab", "fa-github"]
+        "type": "github"
       }
-    ]
+    ],
+    "id": "ai-rag-assist",
+    "description": "A Flask assistant that answers questions from PDF documents and Wikipedia articles using retrieval-augmented generation.",
+    "overview": "Document and Wikipedia question answering.",
+    "features": [
+      "PDF document Q&A",
+      "Wikipedia URL Q&A",
+      "Session context"
+    ],
+    "architecture": "Flask application that extracts source content, then answers natural-language questions with session context.",
+    "engineering": "Flask, Python, Ollama and LangChain from the repository and existing project record.",
+    "shortDescription": "Ask questions across PDFs and Wikipedia sources.",
+    "artLabel": "AI RAG"
   },
   {
     "title": "MonarchOS",
-    "image": "images/monarch-os.png",
-    "imageAlt": "MonarchOS",
+    "image": "",
+    "imageAlt": "MonarchOS project illustration",
     "technologies": [
       "Python",
       "JavaScript",
@@ -79,16 +102,28 @@
     ],
     "links": [
       {
-        "label": "GitHub",
+        "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/monarch-AI-OS",
-        "icon": ["fab", "fa-github"]
+        "type": "github"
       }
-    ]
+    ],
+    "id": "monarchos",
+    "description": "A productivity analytics and time tracking application for tasks, projects, knowledge and workflows.",
+    "overview": "Productivity analytics and time tracking.",
+    "features": [
+      "Daily, weekly and monthly analytics",
+      "Work streak tracking",
+      "Google Sheets synchronization"
+    ],
+    "architecture": "Google Sheets data flows through analytics engines and S3 storage to FastAPI endpoints and a React dashboard.",
+    "engineering": "React, FastAPI, AWS S3 and Google Sheets are documented in the repository.",
+    "shortDescription": "Productivity analytics and time tracking.",
+    "artLabel": "MONARCH OS"
   },
   {
     "title": "LLM-DS",
-    "image": "images/llm-ds.png",
-    "imageAlt": "LLM-DS",
+    "image": "",
+    "imageAlt": "LLM-DS project illustration",
     "technologies": [
       "Python",
       "LLMs",
@@ -103,16 +138,27 @@
     ],
     "links": [
       {
-        "label": "GitHub",
+        "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/LLM-DS",
-        "icon": ["fab", "fa-github"]
+        "type": "github"
       }
-    ]
+    ],
+    "id": "llm-ds",
+    "description": "A domain-flexible autonomous data analysis agent that uses large language models.",
+    "overview": "Autonomous data analysis.",
+    "features": [
+      "Domain-flexible analysis",
+      "LLM-supported workflows"
+    ],
+    "architecture": "The repository describes an LLM-based analysis agent with data cleaning and utility modules.",
+    "engineering": "Python and large language models are stated in the repository description.",
+    "shortDescription": "Autonomous data analysis with large language models.",
+    "artLabel": "LLM / DS"
   },
   {
     "title": "Smart-IB-Assist",
-    "image": "images/smart-ib-assist.png",
-    "imageAlt": "Smart-IB-Assist",
+    "image": "",
+    "imageAlt": "Smart-IB-Assist project illustration",
     "technologies": [
       "Python",
       "LangGraph",
@@ -127,16 +173,27 @@
     ],
     "links": [
       {
-        "label": "GitHub",
+        "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/Smart_IB_Assist",
-        "icon": ["fab", "fa-github"]
+        "type": "github"
       }
-    ]
+    ],
+    "id": "smart-ib-assist",
+    "description": "An agentic research and decision-support platform for investment banking, venture capital, private equity and corporate development.",
+    "overview": "Agentic research and decision support.",
+    "features": [
+      "Research support",
+      "Decision support"
+    ],
+    "architecture": "A backend and frontend platform designed to support investment research and decision workflows.",
+    "engineering": "Python-based backend and a dedicated frontend are reflected in the repository structure.",
+    "shortDescription": "Agentic research and decision support for finance.",
+    "artLabel": "SMART IB"
   },
   {
     "title": "GenAI-Playground",
-    "image": "images/genai-playground.png",
-    "imageAlt": "GenAI-Playground",
+    "image": "images/project_7.png",
+    "imageAlt": "LLM Labs, a project shown within the GenAI Playground repository",
     "technologies": [
       "Python",
       "Generative AI",
@@ -151,10 +208,23 @@
     ],
     "links": [
       {
-        "label": "GitHub",
+        "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/GenAI-Playground",
-        "icon": ["fab", "fa-github"]
+        "type": "github"
       }
-    ]
+    ],
+    "id": "genai-playground",
+    "description": "A collection of generative AI applications and experiments across LLMs, RAG, AI agents and prompt engineering.",
+    "overview": "Generative AI prototypes.",
+    "features": [
+      "AI Data Science Tutor",
+      "AI Code Reviewer",
+      "Advanced Semantic Search Engine",
+      "AI Travel Planner"
+    ],
+    "architecture": "A curated set of smaller applications, prototypes and learning experiments.",
+    "engineering": "Python, JavaScript, Flask, Streamlit, LangChain, ChromaDB, Gemini, Groq and Ollama are listed in its repository README.",
+    "shortDescription": "A collection of practical generative AI experiments.",
+    "artLabel": "GENAI LABS"
   }
 ]

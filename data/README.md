@@ -1,10 +1,13 @@
-# Portfolio data
+# Portfolio content
 
-Update these files to change the repeated content displayed on the site:
+All frequently updated portfolio details live here:
 
-- `projects.json`: title, image, technologies, categories (`web`, `ml`, `genai`) and links.
-- `skills.json`: skill group names and item lists.
-- `achievements.json`: event title, description, Font Awesome icon classes and optional link.
-- `certifications.json`: certificate title, issuer, date, skills and optional link.
+- `profile.json`: brand, name, title, hero summary, biography, profile photo and public profile links. The cube face displays the two name fields, not descriptive copy.
+- `projects.json`: the six pinned repositories, descriptions, optional screenshots, technology tags, features, engineering notes and verified links. Add one project object to add a project to the explorer.
+- `skills.json`: skill group names and technologies.
+- `experience.json`: roles, companies, dates and responsibilities.
+- `certificates.json`: credential name, issuer, date, skills and optional credential URL.
+- `events.json`: event title, date, details and optional source link.
+- `contact.json`: public contact details and footer links.
 
-Use the existing entries as examples and preserve the field names. For project images, add the image under `../images/` and use a site-relative path like `images/my-project.png`.
+Use the current entries as examples and keep their field names. Store project screenshots in `../images/` and reference them using a site-relative path, for example `images/project.png`. If no screenshot exists, omit `image` and the UI will make a crown-led title illustration for that project.
