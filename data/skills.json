@@ -1,91 +1,117 @@
+
 [
   {
     "name": "Programming Languages",
     "items": [
-      "C",
       "Python",
-      "Java",
+      "JavaScript",
       "SQL",
-      "HTML & CSS",
-      "JavaScript"
+      "HTML5",
+      "CSS3"
     ]
   },
   {
-    "name": "Python Expertise",
+    "name": "Frontend Development",
     "items": [
-      "Problem Solving",
-      "OOP",
-      "NumPy",
-      "Pandas",
-      "Matplotlib",
-      "Beautiful Soup",
-      "Scrapy",
-      "TensorFlow",
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Responsive Web Design"
+    ]
+  },
+  {
+    "name": "Backend Development",
+    "items": [
+      "FastAPI",
       "Flask",
-      "Streamlit"
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "API Development",
+      "Authentication",
+      "Backend Architecture"
     ]
   },
   {
-    "name": "Generative AI & LLMs",
+    "name": "Generative AI & LLM Engineering",
     "items": [
+      "Generative AI",
       "Large Language Models",
-      "Mistral",
-      "LLaMA 3",
-      "Gemini API",
+      "LLM Integration",
+      "Prompt Engineering",
       "Groq",
+      "Gemini API",
       "Ollama",
-      "RAG Pipelines",
+      "Llama",
+      "Mistral"
+    ]
+  },
+  {
+    "name": "RAG & Agentic AI",
+    "items": [
+      "Retrieval-Augmented Generation",
       "LangChain",
       "LangGraph",
-      "Llama Index",
+      "AI Agents",
+      "Agentic Workflows",
+      "Tool Calling",
+      "Information Retrieval",
+      "Embeddings",
+      "Semantic Search",
       "Vector Databases",
+      "LlamaIndex"
+    ]
+  },
+  {
+    "name": "Databases & Storage",
+    "items": [
+      "PostgreSQL",
+      "Supabase",
+      "pgvector",
       "ChromaDB",
-      "Semantic Search"
+      "Amazon DynamoDB",
+      "Amazon S3",
+      "SQL",
+      "Database Design"
     ]
   },
   {
-    "name": "JavaScript & Web Development",
+    "name": "Cloud & AWS Services",
     "items": [
-      "VanillaJS",
-      "NodeJS",
-      "ExpressJS",
-      "React",
-      "PostgreSQL"
+      "Amazon Web Services",
+      "Amazon EC2",
+      "AWS Lambda",
+      "Amazon S3",
+      "Render",
+      "Netlify",
+      "Amazon CloudWatch",
+      "Amazon DynamoDB",
+      "Cloud Deployment",
+      "Cloud Infrastructure"
     ]
   },
   {
-    "name": "Automation & Web Mining",
+    "name": "DevOps & Development Tools",
     "items": [
-      "Web Mining",
-      "Web Automation",
-      "Playwright",
-      "Selenium",
-      "Browser Automation"
-    ]
-  },
-  {
-    "name": "Data Science & Analytics",
-    "items": [
-      "Data Modeling",
-      "Data Cleaning",
-      "Data Analysis",
-      "Data Visualization",
-      "Exploratory Data Analysis",
-      "KMeans Clustering",
-      "Scikit-Learn"
-    ]
-  },
-  {
-    "name": "Tools & Platforms",
-    "items": [
+      "Docker",
       "Git",
       "GitHub",
-      "Docker",
-      "Notion",
-      "Netlify",
-      "Canva",
       "Postman",
-      "VS Code"
+      "VS Code",
+      "Netlify",
+      "LangSmith"
+    ]
+  },
+  {
+    "name": "Integrations & Automation",
+    "items": [
+      "Third-Party API Integration",
+      "Groq API",
+      "Gemini API",
+      "Jira API",
+      "Web Automation",
+      "Workflow Automation"
     ]
   }
 ]
