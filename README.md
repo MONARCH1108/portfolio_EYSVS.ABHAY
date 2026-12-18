@@ -46,19 +46,32 @@ A modern, elegant, and responsive personal portfolio website showcasing my skill
 
 ```
 monarch-portfolio/
-├── index.html            # Main HTML file
-├── images/               # Images and assets
-└── README.md             # Project documentation
+├── index.html            # Page structure and fixed copy
+├── styles.css            # All page styling
+├── js/
+│   └── app.js             # Interactions and JSON rendering
+├── data/
+│   ├── projects.json
+│   ├── achievements.json
+│   ├── certifications.json
+│   └── skills.json
+├── images/                # Images and assets
+└── README.md
 ```
+
+## Updating portfolio content
+
+Edit the JSON files in `data/` to add or update projects, achievements, certificates, and technical skills. Keep the same field names as the existing entries. Project images should be placed in `images/` and referenced with a path such as `images/new-project.png`. Project categories use `web`, `ml`, and/or `genai` so the existing filters continue to work.
+
+Because browsers restrict JSON loading from `file://`, open the portfolio through a local web server. From this folder, run `python -m http.server 8000`, then visit `http://localhost:8000`.
 
 ## Customization
 
 - **Colors**: Edit the CSS variables in the `:root` selector to change the color scheme
-- **Content**: Update personal information in the HTML file
+- **Fixed page copy**: Update the text and headings in `index.html`
 - **Images**: Replace images in the "images" folder with your own
-- **Projects**: Add or modify projects in the projects section
-- **Experience**: Update your work and volunteer experiences
-- **Achievements & Certifications**: Add or modify as needed
+- **Projects, skills, achievements, certificates**: Update JSON files in `data/`
+- **Experience**: Update work and volunteer experiences in `index.html`
 
 ## Browser Support
 

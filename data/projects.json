@@ -1,0 +1,215 @@
+[
+  {
+    "title": "LLM-Labs",
+    "image": "images/project_7.png",
+    "imageAlt": "LLM-Labs",
+    "technologies": [
+      "Gemini API",
+      "Ollama",
+      "Flask"
+    ],
+    "categories": [
+      "genai",
+      "web"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/LLM_Labs",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      },
+      {
+        "label": "Blog",
+        "url": "https://medium.com/@abhayemani8/llm-labs-149b8174bd33",
+        "icon": [
+          "fas",
+          "fa-book"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Document Sage: Document Q&A Assistant",
+    "image": "images/project_1.png",
+    "imageAlt": "Document Sage",
+    "technologies": [
+      "LangChain",
+      "Flask",
+      "RAG"
+    ],
+    "categories": [
+      "genai",
+      "web"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/AI_Rag_Assist",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      },
+      {
+        "label": "Blog",
+        "url": "https://medium.com/@abhayemani8/building-a-rag-based-document-q-a-application-with-flask-and-langchain-5b8db9c04cb6",
+        "icon": [
+          "fas",
+          "fa-book"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "AI Conversational Data Science Tutor",
+    "image": "images/project_2.jpg",
+    "imageAlt": "AI DS Tutor",
+    "technologies": [
+      "Gemini",
+      "Streamlit",
+      "LangChain"
+    ],
+    "categories": [
+      "genai",
+      "web"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/GenAI-Playground",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      },
+      {
+        "label": "Blog",
+        "url": "https://medium.com/@abhayemani8/data-science-tutor-ai-comprehensive-documentation-56d9fe73112c",
+        "icon": [
+          "fas",
+          "fa-book"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "AI Powered Travel Planner",
+    "image": "images/project_3.png",
+    "imageAlt": "Travel Planner",
+    "technologies": [
+      "Streamlit",
+      "Google Maps API"
+    ],
+    "categories": [
+      "genai",
+      "web"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/GenAI-Playground",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      },
+      {
+        "label": "Blog",
+        "url": "https://medium.com/@abhayemani8/ai-travel-planner-technical-documentation-bfa4d08e4985",
+        "icon": [
+          "fas",
+          "fa-book"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SubtitleSense: Semantic Search Engine",
+    "image": "images/project_4.png",
+    "imageAlt": "SubtitleSense",
+    "technologies": [
+      "Semantic",
+      "ChromaDB",
+      "NLP"
+    ],
+    "categories": [
+      "ml"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/GenAI-Playground",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      },
+      {
+        "label": "Blog",
+        "url": "https://medium.com/@abhayemani8/building-a-movie-subtitle-search-engine-from-ai-assisted-to-self-coded-development-8a789407471d",
+        "icon": [
+          "fas",
+          "fa-book"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "AI Code Reviewer",
+    "image": "images/project_5.jpeg",
+    "imageAlt": "AI Code Reviewer",
+    "technologies": [
+      "Gemini API",
+      "ollama",
+      "Flask"
+    ],
+    "categories": [
+      "genai",
+      "web"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/GenAI-Playground",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      },
+      {
+        "label": "Blog",
+        "url": "https://medium.com/@abhayemani8/ai-code-reviewer-documentation-0a17280adcfd",
+        "icon": [
+          "fas",
+          "fa-book"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Customer Segmentation with KMeans",
+    "image": "images/project_6.jpeg",
+    "imageAlt": "Customer KMeans",
+    "technologies": [
+      "KMeans",
+      "RFM",
+      "Scikit-Learn"
+    ],
+    "categories": [
+      "ml"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MONARCH1108/CustomerInsights-KMeans.git",
+        "icon": [
+          "fab",
+          "fa-github"
+        ]
+      }
+    ]
+  }
+]

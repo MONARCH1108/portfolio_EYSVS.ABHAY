@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Programming Languages",
+    "items": [
+      "C",
+      "Python",
+      "Java",
+      "SQL",
+      "HTML & CSS",
+      "JavaScript"
+    ]
+  },
+  {
+    "name": "Python Expertise",
+    "items": [
+      "Problem Solving",
+      "OOP",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Beautiful Soup",
+      "Scrapy",
+      "TensorFlow",
+      "Flask",
+      "Streamlit"
+    ]
+  },
+  {
+    "name": "Generative AI & LLMs",
+    "items": [
+      "Large Language Models",
+      "Mistral",
+      "LLaMA 3",
+      "Gemini API",
+      "Groq",
+      "Ollama",
+      "RAG Pipelines",
+      "LangChain",
+      "LangGraph",
+      "Llama Index",
+      "Vector Databases",
+      "ChromaDB",
+      "Semantic Search"
+    ]
+  },
+  {
+    "name": "JavaScript & Web Development",
+    "items": [
+      "VanillaJS",
+      "NodeJS",
+      "ExpressJS",
+      "React",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "name": "Automation & Web Mining",
+    "items": [
+      "Web Mining",
+      "Web Automation",
+      "Playwright",
+      "Selenium",
+      "Browser Automation"
+    ]
+  },
+  {
+    "name": "Data Science & Analytics",
+    "items": [
+      "Data Modeling",
+      "Data Cleaning",
+      "Data Analysis",
+      "Data Visualization",
+      "Exploratory Data Analysis",
+      "KMeans Clustering",
+      "Scikit-Learn"
+    ]
+  },
+  {
+    "name": "Tools & Platforms",
+    "items": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Notion",
+      "Netlify",
+      "Canva",
+      "Postman",
+      "VS Code"
+    ]
+  }
+]

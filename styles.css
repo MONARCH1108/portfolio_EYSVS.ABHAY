@@ -1342,6 +1342,20 @@ nav {
     color: #777;
 }
 
+.certification-skills {
+    margin: 0 0 16px;
+    padding-left: 18px;
+    font-family: var(--body-font);
+    font-size: 15px;
+    color: #bdbdbd;
+}
+
+.certification-skills li:first-child {
+    margin-left: -18px;
+    list-style: none;
+    color: #d1d1d1;
+}
+
 .certification-link {
     color: #ffffff;
 
