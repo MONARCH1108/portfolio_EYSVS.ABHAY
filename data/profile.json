@@ -2,9 +2,9 @@
   "brand": "MONARCH",
   "name": "E.Y.S.V.S Abhay",
   "title": "AI & Full-Stack Dev",
-  "headline": "I build intelligent systems. And the products around them.",
-  "summary": "I build practical AI systems and full-stack products.",
-  "about": "I build intelligent software end to end ? from RAG pipelines, LLM applications, and semantic search systems to production-ready web applications. My core interest is applying AI and deep learning to real-world problems and building useful automation around them.",
+  "headline": "I build production-ready AI applications. LLMs, agents, and RAG systems.",
+  "summary": "I build production-ready AI applications by combining Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), scalable backend systems, and modern full-stack development.",
+  "about": "I build intelligent software end to end, from RAG pipelines, LLM applications, and semantic search systems to production-ready web applications. My core interest is applying AI and deep learning to real-world problems and building useful automation around them.",
   "interests": [
     "AI systems",
     "Agentic workflows",
@@ -16,10 +16,10 @@
   "resume": "",
   "cubeName": "E.Y.S.V.S",
   "cubeWord": "ABHAY",
-  "headlineBefore": "I build intelligent systems.",
-  "headlineMiddle": "And the",
-  "headlineAccent": "products",
-  "headlineAfter": "around them.",
+  "headlineBefore": "I build production-ready AI applications.",
+  "headlineMiddle": "LLMs, agents, and",
+  "headlineAccent": "RAG",
+  "headlineAfter": "systems.",
   "buildingTitle": "MONARCH AI BOT",
   "buildingSubtitle": "Persistent conversational memory"
 }

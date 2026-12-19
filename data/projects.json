@@ -5,12 +5,13 @@
     "imageAlt": "Monarch AI Bot project illustration",
     "technologies": [
       "React",
+      "Vite",
       "FastAPI",
-      "Python",
       "Groq",
       "PostgreSQL",
       "MemPalace",
-      "pgvector"
+      "pgvector",
+      "Docker"
     ],
     "categories": [
       "genai",
@@ -35,7 +36,7 @@
       }
     ],
     "id": "monarch-ai-bot",
-    "description": "A personal AI assistant built around persistent conversational memory.",
+    "description": "A React and FastAPI chatbot deployed with Docker. Guest accounts last 24 hours, conversations stay in PostgreSQL, and MemPalace pulls related memory with pgvector before each Groq reply.",
     "overview": "Personal assistant with persistent memory.",
     "features": [
       "Persistent conversational memory",
@@ -43,21 +44,26 @@
     ],
     "architecture": "React and FastAPI client/server application; PostgreSQL and pgvector support memory retrieval.",
     "engineering": "React, FastAPI, Groq, PostgreSQL, MemPalace and pgvector from the existing project record.",
-    "shortDescription": "Personal AI assistant with persistent memory.",
+    "shortDescription": "Chatbot with guest sessions, memory, and Groq.",
     "artLabel": "MONARCH AI BOT"
   },
   {
     "title": "AI-RAG-Assist",
     "image": "images/project_1.png",
-    "imageAlt": "AI-RAG-Assist project screenshot",
+    "imageAlt": "RAG AI Assistant screen",
+    "images": [
+      {
+        "src": "images/project_1.png",
+        "alt": "RAG AI Assistant screen for Wikipedia and PDF questions"
+      }
+    ],
     "technologies": [
       "Python",
-      "Flask",
       "LangChain",
-      "RAG",
-      "Embeddings",
-      "Vector Search",
-      "LLMs"
+      "Groq",
+      "Sentence Transformers",
+      "Supabase",
+      "pgvector"
     ],
     "categories": [
       "genai",
@@ -72,7 +78,7 @@
       }
     ],
     "id": "ai-rag-assist",
-    "description": "A Flask assistant that answers questions from PDF documents and Wikipedia articles using retrieval-augmented generation.",
+    "description": "A Python RAG pipeline that extracts a document, chunks it, embeds it with sentence transformers, and stores the vectors in Supabase. A question searches those chunks and Groq writes the answer through LangChain.",
     "overview": "Document and Wikipedia question answering.",
     "features": [
       "PDF document Q&A",
@@ -81,7 +87,7 @@
     ],
     "architecture": "Flask application that extracts source content, then answers natural-language questions with session context.",
     "engineering": "Flask, Python, Ollama and LangChain from the repository and existing project record.",
-    "shortDescription": "Ask questions across PDFs and Wikipedia sources.",
+    "shortDescription": "Ingest documents and answer questions with RAG.",
     "artLabel": "AI RAG"
   },
   {
@@ -89,11 +95,13 @@
     "image": "",
     "imageAlt": "MonarchOS project illustration",
     "technologies": [
-      "Python",
-      "JavaScript",
-      "MCP",
-      "AI Automation",
-      "Productivity Analytics"
+      "React",
+      "Vite",
+      "FastAPI",
+      "Pandas",
+      "Google Sheets",
+      "AWS S3",
+      "Groq"
     ],
     "categories": [
       "genai",
@@ -108,7 +116,7 @@
       }
     ],
     "id": "monarchos",
-    "description": "A productivity analytics and time tracking application for tasks, projects, knowledge and workflows.",
+    "description": "A productivity system that reads tasks and time logs from Google Sheets, calculates daily, weekly, and monthly metrics, stores the JSON in S3, and shows the results on a React dashboard.",
     "overview": "Productivity analytics and time tracking.",
     "features": [
       "Daily, weekly and monthly analytics",
@@ -117,7 +125,7 @@
     ],
     "architecture": "Google Sheets data flows through analytics engines and S3 storage to FastAPI endpoints and a React dashboard.",
     "engineering": "React, FastAPI, AWS S3 and Google Sheets are documented in the repository.",
-    "shortDescription": "Productivity analytics and time tracking.",
+    "shortDescription": "Sheets-backed time tracking and analytics.",
     "artLabel": "MONARCH OS"
   },
   {
@@ -144,7 +152,7 @@
       }
     ],
     "id": "llm-ds",
-    "description": "A domain-flexible autonomous data analysis agent that uses large language models.",
+    "description": "An in-progress analysis agent that profiles a dataset, asks an LLM for a cleaning and analysis plan, and runs that plan. Groq and Gemini are the model clients. The full pipeline is still being finished.",
     "overview": "Autonomous data analysis.",
     "features": [
       "Domain-flexible analysis",
@@ -152,7 +160,7 @@
     ],
     "architecture": "The repository describes an LLM-based analysis agent with data cleaning and utility modules.",
     "engineering": "Python and large language models are stated in the repository description.",
-    "shortDescription": "Autonomous data analysis with large language models.",
+    "shortDescription": "LLM agent for cleaning and analyzing data.",
     "artLabel": "LLM / DS"
   },
   {
@@ -162,9 +170,10 @@
     "technologies": [
       "Python",
       "LangGraph",
-      "Agentic AI",
-      "LLMs",
-      "Multi-Agent Systems"
+      "LangChain",
+      "Gemini",
+      "FastAPI",
+      "Pandas"
     ],
     "categories": [
       "genai",
@@ -179,7 +188,7 @@
       }
     ],
     "id": "smart-ib-assist",
-    "description": "An agentic research and decision-support platform for investment banking, venture capital, private equity and corporate development.",
+    "description": "A research assistant for finance work. It classifies a question, gathers a company profile, financials, market data, and news, then answers with Gemini. It can compare more than one company in the same query.",
     "overview": "Agentic research and decision support.",
     "features": [
       "Research support",
@@ -187,20 +196,40 @@
     ],
     "architecture": "A backend and frontend platform designed to support investment research and decision workflows.",
     "engineering": "Python-based backend and a dedicated frontend are reflected in the repository structure.",
-    "shortDescription": "Agentic research and decision support for finance.",
+    "shortDescription": "Company research agent for finance questions.",
     "artLabel": "SMART IB"
   },
   {
     "title": "GenAI-Playground",
-    "image": "images/project_7.png",
-    "imageAlt": "LLM Labs, a project shown within the GenAI Playground repository",
+    "image": "images/project_2.jpg",
+    "imageAlt": "Data Science Tutor AI",
+    "images": [
+      {
+        "src": "images/project_2.jpg",
+        "alt": "Data Science Tutor AI conversation"
+      },
+      {
+        "src": "images/project_5.jpeg",
+        "alt": "AI code reviewer feedback"
+      },
+      {
+        "src": "images/project_4.png",
+        "alt": "Movie subtitle search"
+      },
+      {
+        "src": "images/project_3.png",
+        "alt": "AI travel planner recommendations"
+      }
+    ],
     "technologies": [
       "Python",
-      "Generative AI",
-      "LLMs",
-      "RAG",
-      "Prompt Engineering",
-      "AI Prototyping"
+      "Flask",
+      "Streamlit",
+      "LangChain",
+      "Gemini",
+      "Groq",
+      "Ollama",
+      "ChromaDB"
     ],
     "categories": [
       "genai",
@@ -211,10 +240,15 @@
         "label": "GitHub Repository",
         "url": "https://github.com/MONARCH1108/GenAI-Playground",
         "type": "github"
+      },
+      {
+        "label": "Documentation",
+        "url": "https://github.com/MONARCH1108/GenAI-Playground#projects",
+        "type": "docs"
       }
     ],
     "id": "genai-playground",
-    "description": "A collection of generative AI applications and experiments across LLMs, RAG, AI agents and prompt engineering.",
+    "description": "A set of small AI prototypes: a data science tutor, a Python code reviewer, movie-dialogue search, an OWASP vulnerability scanner, a travel planner, and a voice receptionist. Each one tries a different mix of LLMs, RAG, and prompts, with write-ups linked from the repository.",
     "overview": "Generative AI prototypes.",
     "features": [
       "AI Data Science Tutor",
@@ -224,7 +258,7 @@
     ],
     "architecture": "A curated set of smaller applications, prototypes and learning experiments.",
     "engineering": "Python, JavaScript, Flask, Streamlit, LangChain, ChromaDB, Gemini, Groq and Ollama are listed in its repository README.",
-    "shortDescription": "A collection of practical generative AI experiments.",
+    "shortDescription": "Small LLM, RAG, and agent prototypes.",
     "artLabel": "GENAI LABS"
   }
 ]

@@ -16,15 +16,16 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#work" data-view-link="work" aria-label="Monarch home">
+    <a class="brand" href="#home" data-view-link="home" aria-label="Monarch home">
       <img src="images/2.png" alt="">
       <span>MONARCH</span>
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     <nav class="primary-nav" aria-label="Main navigation">
-      <button class="nav-item is-active" data-view="work" aria-current="page">Work</button>
-      <button class="nav-item" data-view="stack">Stack</button>
+      <button class="nav-item is-active" data-view="home" aria-current="page">Home</button>
       <button class="nav-item" data-view="about">About</button>
+      <button class="nav-item" data-view="projects">Projects</button>
+      <button class="nav-item" data-view="stack">Stack</button>
       <button class="nav-item" data-view="experience">Experience</button>
       <button class="nav-item" data-view="certificates">Certificates</button>
       <button class="nav-item" data-view="events">Events</button>
@@ -34,35 +35,46 @@
   </header>
 
   <main id="main-content" class="app-main">
-    <section class="view-panel work-view is-visible" data-panel="work" aria-labelledby="hero-title">
-      <div class="hero-band">
+    <section class="view-panel home-view is-visible" data-panel="home" aria-labelledby="hero-title">
+      <div class="home-stage">
         <div class="hero-copy">
+          <p class="eyebrow">Portfolio</p>
           <h1 id="hero-title" data-profile="name" tabindex="-1">E.Y.S.V.S Abhay</h1>
-          <p class="hero-role" data-profile="title">AI &amp; Full-Stack Dev</p>
-          <p class="hero-summary" data-profile="summary">AI engineer building practical, full-stack products.</p>
+          <p class="hero-role">AI Engineer | Building LLM Applications, AI Agents &amp; RAG Systems | Full-Stack Developer</p>
+          <p class="hero-summary" data-profile="summary">I build production-ready AI applications by combining Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), scalable backend systems, and modern full-stack development.</p>
           <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
+          <div class="hero-actions">
+            <button class="button button-gold" type="button" data-view="projects">View projects <span aria-hidden="true">↗</span></button>
+            <button class="button button-outline" type="button" data-view="about">About me</button>
+          </div>
         </div>
         <div class="identity-art">
           <img class="hero-brand-logo" src="images/monarch-logo-transparent.png" alt="Monarch crown logo">
         </div>
       </div>
+      <div class="home-focus" id="home-focus" aria-label="Focus areas"></div>
+    </section>
+
+    <section class="view-panel content-view about-view" data-panel="about" hidden>
+      <div class="view-heading"><p class="eyebrow">THE PERSON BEHIND THE WORK</p><h1 tabindex="-1">About <span>Me</span></h1></div>
+      <div class="about-layout"><div class="about-photo-wrap"><img id="profile-photo" src="images/pic.jpeg" alt="E.Y.S.V.S Abhay"></div><div class="about-copy"><p class="about-role" data-profile="title">AI &amp; FULL-STACK ENGINEER</p><h2 data-profile="name">E.Y.S.V.S Abhay</h2><p class="about-summary" data-profile="about"></p><h3>Engineering interests</h3><div class="interest-list" id="interest-list"></div><div class="about-links" id="about-links"></div></div></div>
+    </section>
+
+    <section class="view-panel projects-view" data-panel="projects" hidden aria-labelledby="projects-title">
+      <div class="projects-heading">
+        <h1 id="projects-title" tabindex="-1">Selected <span>Projects</span></h1>
+      </div>
       <section class="project-explorer" id="project-explorer" aria-label="Projects">
+        <article class="project-detail" id="project-detail" aria-live="polite"></article>
         <div class="project-list-column">
-          <div class="section-kicker"><h2>Projects</h2></div>
           <div class="project-list" id="project-list" role="listbox" aria-label="Choose a project"></div>
         </div>
-        <article class="project-detail" id="project-detail" aria-live="polite"></article>
       </section>
     </section>
 
     <section class="view-panel content-view" data-panel="stack" hidden>
       <div class="view-heading"><p class="eyebrow">TOOLS &amp; PRACTICE</p><h1 tabindex="-1">Engineering <span>stack</span></h1><p>Technologies I use to design, build and ship software.</p></div>
       <div class="stack-grid" id="stack-grid"></div>
-    </section>
-
-    <section class="view-panel content-view about-view" data-panel="about" hidden>
-      <div class="view-heading"><p class="eyebrow">THE PERSON BEHIND THE WORK</p><h1 tabindex="-1">About <span>Me</span></h1></div>
-      <div class="about-layout"><div class="about-photo-wrap"><img id="profile-photo" src="images/pic.jpeg" alt="E.Y.S.V.S Abhay"></div><div class="about-copy"><p class="about-role" data-profile="title">AI &amp; FULL-STACK ENGINEER</p><h2 data-profile="name">E.Y.S.V.S Abhay</h2><p class="about-summary" data-profile="about"></p><h3>Engineering interests</h3><div class="interest-list" id="interest-list"></div><div class="about-links" id="about-links"></div></div></div>
     </section>
 
     <section class="view-panel content-view" data-panel="experience" hidden>
@@ -86,6 +98,7 @@
     </section>
   </main>
 
+  <div id="shot-lightbox" class="shot-lightbox" hidden></div>
   <footer class="site-footer">
     <div class="footer-signature"><img src="images/2.png" alt=""><span>BUILD <i>•</i> INNOVATE <i>•</i> <b>DEPLOY</b></span></div>
     <div class="footer-links" id="footer-links"></div>

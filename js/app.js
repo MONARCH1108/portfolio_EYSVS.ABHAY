@@ -6,8 +6,7 @@ const safeUrl = value => {
 };
 let data = {};
 let selectedProject = 0;
-let expandedProject = false;
-let lastProjectTrigger = null;
+let openShot = null;
 
 async function loadPortfolioData() {
   const values = await Promise.all(dataFiles.map(async name => {
@@ -44,52 +43,90 @@ function renderProjectList() {
   const list = document.querySelector('#project-list');
   list.innerHTML = data.projects.map((project, index) => `
     <button class="project-row${index === selectedProject ? ' is-selected' : ''}" type="button" role="option" aria-selected="${index === selectedProject}" data-project-index="${index}">
-      <span class="project-number">${String(index + 1).padStart(2, '0')}</span><span class="project-row-text"><strong>${html(project.title)}</strong><small>${html(project.shortDescription || project.description)}</small></span><span class="project-arrow" aria-hidden="true">↗</span>
+      <span class="project-mark" aria-hidden="true"></span><span class="project-number">${String(index + 1).padStart(2, '0')}</span><span class="project-row-text"><strong>${html(project.title)}</strong><small>${html(project.shortDescription || project.description)}</small></span>
     </button>`).join('');
   list.querySelectorAll('[data-project-index]').forEach(button => button.addEventListener('click', () => {
-    lastProjectTrigger = button;
     selectedProject = Number(button.dataset.projectIndex);
-    expandedProject = false;
+    openShot = null;
     renderProjectList();
     renderProjectDetail();
     if (window.matchMedia('(max-width: 760px)').matches) document.querySelector('#project-detail').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
 }
 
-function projectArtwork(project) {
-  if (project.image) return `<img class="detail-image" src="${html(project.image)}" alt="${html(project.imageAlt || `${project.title} screenshot`)}" fetchpriority="high">`;
-  const shortName = html(project.artLabel || project.title);
-  return `<div class="detail-art" role="img" aria-label="${html(project.imageAlt || `${project.title} project illustration`)}"><img src="images/2.png" alt=""><span class="detail-art-index">MONARCH / ${String(selectedProject + 1).padStart(2, '0')}</span><strong>${shortName}</strong><span class="detail-art-rule"></span><span class="detail-art-caption">PROJECT STUDY</span></div>`;
+function projectLinkKind(link) {
+  const label = String(link.label || '').toLowerCase();
+  const type = String(link.type || '').toLowerCase();
+  if (type === 'github' || label.includes('github')) return 'github';
+  if (type === 'live' || /live|demo/.test(label)) return 'live';
+  if (type === 'docs' || label.includes('doc')) return 'docs';
+  return '';
+}
+
+function renderProjectLinks(project) {
+  const available = (project.links || []).filter(link => safeUrl(link.url));
+  const order = [['github', 'GitHub'], ['live', 'Live'], ['docs', 'Documentation']];
+  return order.map(([kind, label]) => {
+    const match = available.find(link => projectLinkKind(link) === kind);
+    if (!match) return '';
+    return `<a class="project-external-link" href="${html(safeUrl(match.url))}" target="_blank" rel="noopener noreferrer"><span>${label}</span><span aria-hidden="true">↗</span></a>`;
+  }).join('');
+}
+
+function projectImages(project) {
+  const listed = (project.images || []).map(item => {
+    if (typeof item === 'string') return { src: item.trim(), alt: project.imageAlt || `${project.title} screenshot` };
+    return { src: String(item.src || '').trim(), alt: item.alt || project.imageAlt || `${project.title} screenshot` };
+  }).filter(item => item.src);
+  if (listed.length) return listed;
+  const single = String(project.image || '').trim();
+  return single ? [{ src: single, alt: project.imageAlt || `${project.title} screenshot` }] : [];
+}
+
+function renderShot() {
+  const node = document.querySelector('#shot-lightbox');
+  if (!node) return;
+  const images = data.projects?.[selectedProject] ? projectImages(data.projects[selectedProject]) : [];
+  const shot = images[openShot];
+  if (!shot) {
+    node.hidden = true;
+    node.innerHTML = '';
+    return;
+  }
+  node.hidden = false;
+  node.innerHTML = `<button type="button" class="shot-close" data-close-shot>Close</button><img data-shot-frame src="${html(shot.src)}" alt="${html(shot.alt)}">`;
+  node.onclick = event => {
+    if (event.target.closest('[data-shot-frame]')) return;
+    closeShot();
+  };
+}
+
+function closeShot() {
+  openShot = null;
+  renderShot();
 }
 
 function renderProjectDetail() {
   const project = data.projects[selectedProject];
   if (!project) return;
   const tags = (project.technologies || []).map(tag => `<span class="tech-tag">${html(tag)}</span>`).join('');
-  const links = (project.links || []).filter(link => safeUrl(link.url)).slice(0, 5).map(link => `<a class="project-external-link" href="${html(safeUrl(link.url))}" target="_blank" rel="noopener noreferrer"><span>${html(link.label)}</span><span aria-hidden="true">↗</span></a>`).join('');
-  const close = expandedProject ? `<button type="button" class="collapse-project" data-collapse-project aria-label="Collapse project details"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Close details</span></button>` : '';
-  document.querySelector('#project-detail').classList.toggle('is-expanded', expandedProject);
+  const links = renderProjectLinks(project);
+  const images = projectImages(project);
+  const imageBlock = images.length ? `<div class="project-shots">${images.map((image, index) => `<button type="button" class="shot-thumb" data-shot="${index}" aria-label="Open ${html(image.alt)}"><img src="${html(image.src)}" alt=""></button>`).join('')}</div>` : '';
+  const foot = `${links ? `<div class="project-links">${links}</div>` : ''}${imageBlock}`;
   document.querySelector('#project-detail').innerHTML = `
-    ${close}<div class="detail-visual">${projectArtwork(project)}</div>
-    <div class="detail-copy"><div class="detail-meta"><span>PROJECT / ${String(selectedProject + 1).padStart(2, '0')}</span><span>${html(project.status || 'Project')}</span></div>
-      <h2>${html(project.title)}</h2><p class="detail-description">${html(project.description)}</p>
+    <div class="detail-copy">
+      <div class="detail-meta"><span>PROJECT / ${String(selectedProject + 1).padStart(2, '0')}</span></div>
+      <h2>${html(project.title)}</h2>
+      <p class="detail-description">${html(project.description)}</p>
       <div class="tech-tags">${tags}</div>
-      <button class="expand-project" type="button" aria-expanded="${expandedProject}" data-expand-project>${expandedProject ? 'Hide overview' : 'View project details'} <span aria-hidden="true">↗</span></button>
-      ${expandedProject ? `<div class="expanded-content"><div><h3>Overview</h3><p>${html(project.overview || project.description)}</p></div>
-        ${(project.features || []).length ? `<div><h3>Key features</h3><ul>${project.features.map(feature => `<li>${html(feature)}</li>`).join('')}</ul></div>` : ''}
-        ${(project.architecture || project.engineering) ? `<div><h3>Engineering</h3><p>${html(project.architecture || project.engineering)}</p></div>` : ''}
-        ${links ? `<div><h3>Project links</h3><div class="project-link-list">${links}</div></div>` : ''}</div>` : ''}
+      ${foot ? `<div class="detail-foot">${foot}</div>` : ''}
     </div>`;
-  document.querySelector('[data-expand-project]').addEventListener('click', () => {
-    expandedProject = !expandedProject;
-    renderProjectDetail();
-    if (expandedProject) document.querySelector('[data-collapse-project]')?.focus({ preventScroll: true });
-  });
-  document.querySelector('[data-collapse-project]')?.addEventListener('click', () => {
-    expandedProject = false;
-    renderProjectDetail();
-    lastProjectTrigger?.focus({ preventScroll: true });
-  });
+  document.querySelectorAll('[data-shot]').forEach(button => button.addEventListener('click', () => {
+    openShot = Number(button.dataset.shot);
+    renderShot();
+  }));
+  renderShot();
 }
 
 function renderSkills() {
@@ -111,6 +148,8 @@ function renderAbout() {
   if (headline) headline.innerHTML = `${html(profile.headlineBefore)}<br>${html(profile.headlineMiddle)} <span>${html(profile.headlineAccent)}</span> ${html(profile.headlineAfter)}`;
   document.querySelector('#profile-photo').src = profile.photo;
   document.querySelector('#interest-list').innerHTML = (profile.interests || []).map(item => `<span>${html(item)}</span>`).join('');
+  const focus = document.querySelector('#home-focus');
+  if (focus) focus.innerHTML = (profile.interests || []).map((item, index) => `<div class="focus-item"><span>${String(index + 1).padStart(2, '0')}</span><strong>${html(item)}</strong></div>`).join('');
   const socials = [
     profile.github && { label: 'GitHub', url: profile.github, icon: 'fa-brands fa-github' },
     profile.linkedin && { label: 'LinkedIn', url: profile.linkedin, icon: 'fa-brands fa-linkedin-in' },
@@ -172,10 +211,8 @@ function initInteractions() {
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') {
-      if (expandedProject) {
-        expandedProject = false;
-        renderProjectDetail();
-        lastProjectTrigger?.focus({ preventScroll: true });
+      if (openShot !== null) {
+        closeShot();
       } else if (document.querySelector('.primary-nav').classList.contains('is-open')) {
         document.querySelector('.primary-nav').classList.remove('is-open');
         menuToggle.setAttribute('aria-expanded', 'false');
@@ -198,7 +235,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderContact();
     initInteractions();
     document.querySelector('#year').textContent = new Date().getFullYear();
-    setView('work', { keepFocus: true });
+    setView('home', { keepFocus: true });
   } catch (error) {
     document.querySelector('#main-content').innerHTML = '<p class="load-error">Portfolio information could not be loaded. Open this folder through the local server instructions in README.md.</p>';
     console.error(error);
